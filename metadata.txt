@@ -13,7 +13,7 @@ email=gerome.pecheur@ign.fr
 
 about=Route selection based on the 'shortest path' algorithm
 
-https://ignf.github.io/ShortestPath-qgis-plugin/
+homepage=https://ignf.github.io/ShortestPath-qgis-plugin/
 tracker=https://github.com/IGNF/ShortestPath-qgis-plugin/issues
 repository=https://github.com/IGNF/ShortestPath-qgis-plugin
 # End of mandatory metadata
