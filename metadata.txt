@@ -4,7 +4,7 @@
 
 [general]
 name=IGN ShortestPath
-qgisMinimumVersion=3.0
+qgisMinimumVersion=3.34
 qgisMaximumVersion=4.99
 description=Route selection based on the 'shortest path' algorithm, the "IGN PluginsManager" plugin must be installed beforehand.
 version=1.4.1
