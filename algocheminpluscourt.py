@@ -6,7 +6,7 @@ from qgis.PyQt.QtGui import QGuiApplication
 import time
 from qgis import processing
 from .fonction import afficheerreur
-from .mapping_version import *
+# from .mapping_version import *
 
 CLEABS = "cleabs"
 
@@ -61,7 +61,7 @@ class cheminpluscourt:
 
         start_time = time.time()
 
-        QGuiApplication.setOverrideCursor(WaitCursor)
+        QGuiApplication.setOverrideCursor(Qt.CursorShape.WaitCursor)
 
         # sauvegarde des id du tronçon initial et final
         objetsselectionlayerini = self.layer.selectedFeatures()

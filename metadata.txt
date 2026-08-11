@@ -6,8 +6,8 @@
 name=IGN ShortestPath
 qgisMinimumVersion=3.0
 qgisMaximumVersion=4.99
-description=Route selection based on the 'shortest path' algorithm
-version=1.4.0
+description=Route selection based on the 'shortest path' algorithm, the "IGN PluginsManager" plugin must be installed beforehand.
+version=1.4.1
 author=Gérôme PECHEUR (IGN)
 email=gerome.pecheur@ign.fr
 
@@ -23,6 +23,7 @@ repository=https://github.com/IGNF/ShortestPath-qgis-plugin
 hasProcessingProvider=no
 # Uncomment the following line and add your changelog:
 changelog=
+    v1.4.1 :	- Compatible QT6 uniquement
     v1.4.0 :	- Changement de nom
 	v1.3.0 :	- Compatible QGIS4
 			- Prise en compte de LineString,LineStringZ,LineStringZM,MultiLineString,MultiLineStringZ,MultiLineStringZM 
