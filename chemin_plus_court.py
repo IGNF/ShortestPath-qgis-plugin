@@ -21,6 +21,7 @@
  *                                                                         *
  ***************************************************************************/
 """
+from qgis.PyQt.QtWidgets import QMessageBox
 from qgis.core import QgsWkbTypes
 from .algocheminpluscourt import *
 
@@ -65,6 +66,8 @@ class CheminPlusCourt:
         if self.layer.selectedFeatureCount() == 2:
             self.cheminpluscourt.cheminpluscourt()
             self.iface.actionZoomToSelected().trigger()
+        else:
+            afficheerreur("veuillez sélectionner 2 tronçons","Avertissement")
 
 
 

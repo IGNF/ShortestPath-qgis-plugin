@@ -1,26 +1,26 @@
-
-from .mapping_version import *
+from qgis.PyQt.QtWidgets import QMessageBox
+from qgis.PyQt.QtCore import Qt
 
 def afficheerreur(text, titre="Erreur"):
     msg = QMessageBox()
-    msg.setIcon(Warning)
+    msg.setIcon(QMessageBox.Icon.Warning)
     msg.setWindowTitle(titre)
-    msg.setStandardButtons(Ok)
+    msg.setStandardButtons(QMessageBox.StandardButton.Ok)
     msg.setText(text)
-    msg.setWindowFlags(WindowStaysOnTopHint)
+    msg.setWindowFlags(Qt.WindowType.Dialog)
     msg.exec()
 
 def affichemessageAvertissement(text, titre):
     msg = QMessageBox()
-    msg.setIcon(Warning)
+    msg.setIcon(QMessageBox.Icon.Warning)
 
     msg.setWindowTitle(titre)
     msg.setText(text)
-    btnAnnuler = msg.addButton("Annuler", YesRole)
+    btnAnnuler = msg.addButton("Annuler", QMessageBox.ButtonRole.YesRole)
     btnAnnuler.setStyleSheet("color:red ; font-weight: bold")
-    btnValider = msg.addButton("valider les modifications", AcceptRole)
+    btnValider = msg.addButton("valider les modifications", QMessageBox.ButtonRole.AcceptRole)
     btnValider.setStyleSheet("color:green ; font-weight: bold")
-    msg.setWindowFlags(WindowStaysOnTopHint)
+    msg.setWindowFlags(Qt.WindowType.Dialog)
     msg.exec()
 
     if msg.clickedButton() == btnAnnuler:
