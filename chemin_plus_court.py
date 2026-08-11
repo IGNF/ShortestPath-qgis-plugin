@@ -41,7 +41,7 @@ class CheminPlusCourt:
         # test si un projet est chargé
         projet = QgsProject.instance()
         if len(projet.mapLayers()) <= 0:
-            QMessageBox.warning(self.iface.mainWindow(),"Attention","veuillez charger un projet",QMessageBox.Ok)
+            QMessageBox.warning(self.iface.mainWindow(),"Attention","veuillez charger un projet",QMessageBox.StandardButton.Ok)
             return
         self.layer = self.iface.activeLayer()
         if not self.layer:

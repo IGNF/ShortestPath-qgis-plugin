@@ -6,7 +6,6 @@ from qgis.PyQt.QtGui import QGuiApplication
 import time
 from qgis import processing
 from .fonction import afficheerreur
-# from .mapping_version import *
 
 CLEABS = "cleabs"
 
@@ -22,7 +21,7 @@ class cheminpluscourt:
         # selection des entités du memory layer compris dans la zone ecran
         rect = self.iface.mapCanvas().extent()
         request = QgsFeatureRequest(rect)
-        request.setFlags(QgsFeatureRequest.ExactIntersect)
+        request.setFlags(QgsFeatureRequest.Flag.ExactIntersect)
         listid = []
         for f in self.layer.getFeatures(request):
             listid.append(f.id())
@@ -143,8 +142,8 @@ class cheminpluscourt:
         processing.run("qgis:selectbylocation",
                        {'INPUT': self.layer, 'PREDICATE': [6], 'INTERSECT': couche_resultante, 'METHOD': 0, })
         # on ajoute à la sélection le premier et le dernier tronçon pour régler le pb d'effet de bord
-        self.layer.selectByIds([objetsselectionlayerini[0].id()], QgsVectorLayer.AddToSelection)
-        self.layer.selectByIds([objetsselectionlayerini[1].id()], QgsVectorLayer.AddToSelection)
+        self.layer.selectByIds([objetsselectionlayerini[0].id()], QgsVectorLayer.SelectBehavior.AddToSelection)
+        self.layer.selectByIds([objetsselectionlayerini[1].id()], QgsVectorLayer.SelectBehavior.AddToSelection)
 
         # supprimer la couche temporaire apres la selectionbylocation
         QgsProject.instance().removeMapLayer(couche_resultante)
