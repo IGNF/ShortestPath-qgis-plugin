@@ -3,12 +3,13 @@ This python plugin allows to select the linear objects forming the shortest path
 
 ## Pré-requis
 
-qgisMinimumVersion=3.4
+qgisMinimumVersion=3.34  
+"IGN PluginsManager" doit être préalablement installé
 
 ## Fonctionnalités
 
 French :
-* A partir de deux objets linéaires sélectionnés, calcul et sélection des tronçons formant le plus court chenmin entre les deux tronçons d'origine.
+* À partir de deux objets linéaires sélectionnés, calcul et sélection des tronçons formant le plus court chenmin entre les deux tronçons d'origine.
 
 
 English : 
